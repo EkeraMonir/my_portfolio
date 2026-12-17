@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">My<span>Portfolio</span></a>
+            <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a
+                    class="active" href="contact.html">Contact</a></nav>
+        </div>
+    </header>
+    <main class="container page-content">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <h1>Let's Contact</h1>
+                <p>Feel free to contact me through email or connect on social media.</p>
+                <div class="social-links">
+                    <a href="mailto:ekeramonirchy078@gmail.com"><i
+                            class="fa-solid fa-envelope"></i><span>Email</span></a>
+                    <a href="https://www.linkedin.com/in/ekera-monir-90ab94347/" target="_blank" rel="noopener"><i
+                            class="fa-brands fa-linkedin"></i><span>LinkedIn Profile</span></a>
+                    <a href="https://github.com/EkeraMonir" target="_blank" rel="noopener"><i
+                            class="fa-brands fa-github"></i><span>GitHub Profile</span></a>
+                </div>
+            </div>
+            <div class="content-card form-card">
+                <h2>Send Me a Message</h2>
+                <form onsubmit="showMessage(event)">
+                    <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name"
+                            placeholder="Enter your name" required></div>
+                    <div class="form-group"><label for="email">Email Address</label><input type="email" id="email"
+                            name="email" placeholder="Enter your email" required></div>
+                    <div class="form-group"><label for="message">Message or Feedback</label><textarea id="message"
+                            name="message" rows="4" placeholder="Write your message..." required></textarea></div>
+                    <fieldset class="form-group">
+                        <legend>Select Your Interests</legend>
+                        <label class="choice"><input type="checkbox" name="interests" value="Web Design"> Web
+                            Design</label>
+                        <label class="choice"><input type="checkbox" name="interests" value="Programming">
+                            Programming</label>
+                        <label class="choice"><input type="checkbox" name="interests" value="Database"> Database</label>
+                    </fieldset>
+                    <fieldset class="form-group">
+                        <legend>Preferred Contact Method</legend>
+                        <label class="choice"><input type="radio" name="contact_method" value="Email" required>
+                            Email</label>
+                        <label class="choice"><input type="radio" name="contact_method" value="Phone"> Phone</label>
+                    </fieldset>
+                    <div class="form-group"><label for="department">Department or Course</label>
+                        <select id="department" name="department" required>
+                            <option value="">-- Select an option --</option>
+                            <option value="CSE">Computer Science & Engineering</option>
+                            <option value="EEE">Electrical & Electronic Engineering</option>
+                            <option value="BBA">Business Administration</option>
+                            <option value="English">English</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-actions"><button type="submit" class="btn">Submit</button><button type="reset"
+                            class="btn btn-secondary">Reset</button></div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 ekeramonir.</p>
+    </footer>
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            alert("Your form has been submitted successfully!");
+            event.target.reset();
+        }
+    </script>
+</body>
+
+</html>
